@@ -1,5 +1,5 @@
 [project]
-name = "doubao_tts_mcp"
+name = "iflow-mcp_doubao_tts_mcp"
 version = "0.1.0"
 description = "火山引擎 TTS MCP 服务"
 authors = [

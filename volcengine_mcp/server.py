@@ -163,6 +163,9 @@ def list_voice() -> list:
     return VOICE_LIST
 
 def main():
+    import sys
+    sys.stderr.write("Starting FastMCP server...\n")
+    sys.stderr.flush()
     mcp.run()
 #print("准备启动 MCP 服务")
 if __name__ == "__main__":
